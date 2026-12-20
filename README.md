@@ -13,24 +13,24 @@ I started out writing avionics software for the NH90 helicopter, in Ada and C++,
 
 ### Things I built
 
-**[TrashSort](https://github.com/MarcoGiulioGrilli/TrashSort)**
-Point your phone at a piece of waste and it tells you which bin it goes in. We didn't just fine-tune MobileNetV2: we ran a 45-run factorial experiment with ANOVA to choose the training setup, then shipped the model as TFLite behind a REST API, with a web UI, all in one Docker container tested on six different laptops.
+#### [TrashSort](https://github.com/MarcoGiulioGrilli/TrashSort)
+Point your phone at a piece of waste and it tells you which bin it goes in. We didn't just fine-tune MobileNetV2: we ran a 45-run factorial experiment with ANOVA to choose the training setup, then shipped the model as TFLite behind a REST API, with a web UI, all in one Docker container tested on six different laptops.<br>
 `Python` `TensorFlow` `Docker`
 
-**[Optimal Route Planner](https://github.com/MarcoGiulioGrilli/Optimal-Route-Planner-For-Electric-Vehicles)**
-Electric car, highway, limited range: which stations do you stop at to arrive with the fewest stops? Written in plain C with a focus on efficiency, it passed all 100+ test cases and got 30/30 cum laude.
+#### [Optimal Route Planner](https://github.com/MarcoGiulioGrilli/Optimal-Route-Planner-For-Electric-Vehicles)
+Electric car, highway, limited range: which stations do you stop at to arrive with the fewest stops? Written in plain C with a focus on efficiency, it passed all 100+ test cases and got 30/30 cum laude.<br>
 `C` `Algorithms`
 
-**[IdeaHub UPM](https://github.com/MarcoGiulioGrilli/ideahub-upm)**
-A platform where students publish startup ideas and investors can contact them. Built as a team in Scrum sprints, with every pull request going through lint, type checks, unit, database and browser tests.
+#### [IdeaHub UPM](https://github.com/MarcoGiulioGrilli/ideahub-upm)
+A platform where students publish startup ideas and investors can contact them. Built as a team in Scrum sprints, with every pull request going through lint, type checks, unit, database and browser tests.<br>
 `Next.js` `TypeScript` `Supabase`
 
-**[My Shelfie](https://github.com/MarcoGiulioGrilli/Software-Engineering-Board-Game)**
-The board game, playable online by up to four people. Client-server over both Socket and RMI, a command-line client and a JavaFX one.
+#### [My Shelfie](https://github.com/MarcoGiulioGrilli/Software-Engineering-Board-Game)
+The board game, playable online by up to four people. Client-server over both Socket and RMI, a command-line client and a JavaFX one.<br>
 `Java` `JavaFX`
 
-**[Memory Interface Module](https://github.com/MarcoGiulioGrilli/Memory-Interface-Module-in-VHDL)**
-A hardware module that reads from memory and routes the data to one of four outputs, designed as a state machine in VHDL and checked against randomly generated tests before and after synthesis.
+#### [Memory Interface Module](https://github.com/MarcoGiulioGrilli/Memory-Interface-Module-in-VHDL)
+A hardware module that reads from memory and routes the data to one of four outputs, designed as a state machine in VHDL and checked against randomly generated tests before and after synthesis.<br>
 `VHDL`
 
 ### What I work with
